@@ -33,7 +33,11 @@ end
 
 # After you have some experience using TDD, you can use the typical
 # Red-Green-Refactor workflow.
-# https://thoughtbot.com/upcase/videos/red-green-refactor-by-example
+# https://web.archive.org/web/20260509230210/https://thoughtbot.com/upcase/videos/red-green-refactor-by-example
+# NOTE: The link above is to an archived version of the original page, which is
+# now retired. As such, the video is now unavailable. You can safely proceed
+# with the rest of the page's content though as the video isn't needed to
+# complete the exercise.
 
 # Since this is probably your first experience with TDD, let's extend the
 # workflow to include a few more steps:
